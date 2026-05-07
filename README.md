@@ -172,7 +172,19 @@ AI Agent Deployment Engineer Takehome/
 
 ## Design Rationale
 
-For a detailed walkthrough of the prompting strategy, architectural decisions, code quality choices, and what I would build next, see [DESIGN_DECISIONS.md](./DESIGN_DECISIONS.md). That document explains the reasoning behind every major decision—why generation and evaluation are separated, how the judge loop improves quality, why we transform unsafe requests instead of refusing them, and more.
+For a detailed walkthrough of the prompting strategy, architectural decisions, code quality choices, and what I would build next, see [DESIGN_DECISIONS.md](./DESIGN_DECISIONS.md).
+
+## What I Would Build Next
+
+If I had 2 more hours, I would prioritize:
+
+1. **Persistent character memory** — Save favorite characters across sessions so children can revisit "Brushwing the Dragon" in future runs
+2. **Parent customization controls** — A simple `~/.storyconfig` file for themes to avoid, preferred length, age range
+3. **Story benchmarking dataset** — 10–20 prompt/score pairs to calibrate the judge's threshold (currently 3.5 is somewhat arbitrary)
+4. **Reading-level adaptation** — Age parameter (5 vs 10) to adjust vocabulary and sentence complexity
+5. **Narration mode** — Text-to-speech integration for a true bedtime story experience
+
+See [DESIGN_DECISIONS.md](./DESIGN_DECISIONS.md#what-i-would-build-next) for the full rationale behind each.
 
 ## Requirements
 
